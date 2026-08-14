@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 550">
+  <rect width="1000" height="550" fill="#eeeeee"/>
+  <rect x="105" y="95" width="790" height="360" rx="22" fill="#fff" stroke="#222" stroke-width="3"/>
+  <rect x="140" y="135" width="180" height="40" rx="8" fill="#222"/>
+  <rect x="140" y="210" width="680" height="28" rx="8" fill="#ddd"/>
+  <rect x="140" y="260" width="300" height="28" rx="8" fill="#ddd"/>
+  <rect x="470" y="260" width="350" height="28" rx="8" fill="#ddd"/>
+  <rect x="140" y="315" width="680" height="28" rx="8" fill="#ddd"/>
+  <rect x="140" y="370" width="210" height="42" rx="10" fill="#222"/>
+  <text x="500" y="55" text-anchor="middle" font-family="Arial" font-size="36" font-weight="bold" fill="#222">STUDENT COUNSELING FORMS</text>
+</svg>

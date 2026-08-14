@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Jampana Satya Rishi Varma - Python Full Stack Developer Portfolio">
+  <title>Rishi Varma | Portfolio</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <!-- AOS Animations -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top custom-navbar">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#home">
+        <span class="brand-dot"></span> Rishi Varma
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+              data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false"
+              aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+          <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#summary">Summary</a></li>
+          <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+          <li class="nav-item"><a class="nav-link" href="#internship">Internship</a></li>
+          <li class="nav-item"><a class="nav-link" href="#certificates">Certificates</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="nav-tools ms-lg-3">
+          <button id="themeToggle" class="icon-control" type="button" title="Toggle theme" aria-label="Toggle theme">
+            <i class="bi bi-moon-stars-fill"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header id="home" class="hero-section">
+    <div class="hero-grid"></div>
+    <div class="container position-relative">
+      <div class="row align-items-center min-vh-100 py-5">
+        <div class="col-lg-7" data-aos="fade-right" data-aos-duration="1000">
+          <p class="hero-kicker">B.TECH INFORMATION TECHNOLOGY</p>
+          <h1 class="display-3 fw-800">
+            Hi, I'm <span id="profileName" class="text-gradient">Rishi Varma</span>
+          </h1>
+          <p id="profileRole" class="hero-role">Python Full Stack Developer</p>
+          <p class="hero-text">
+            I build responsive and practical full-stack web applications using
+            Python, Django, React.js, Node.js, SQL and modern web technologies.
+          </p>
+
+          <div class="d-flex flex-wrap gap-3 mt-4">
+            <a href="#projects" class="btn btn-light btn-lg px-4">
+              View Projects <i class="bi bi-arrow-right ms-1"></i>
+            </a>
+            <a href="#contact" class="btn btn-outline-light btn-lg px-4">
+              Contact Me
+            </a>
+            <a href="#summary" class="btn btn-ghost btn-lg px-4">
+              Explore More <i class="bi bi-stars ms-1"></i>
+            </a>
+          </div>
+
+          <div class="hero-links mt-4">
+            <a href="mailto:rishivarmaj@gmail.com" aria-label="Email"><i class="bi bi-envelope"></i></a>
+            <a href="https://linkedin.com/in/jsrishivarama" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            <a href="https://github.com/JSRISHIVARMA" target="_blank" rel="noopener" aria-label="GitHub"><i class="bi bi-github"></i></a>
+          </div>
+        </div>
+
+        <div class="col-lg-5 mt-5 mt-lg-0" data-aos="zoom-in" data-aos-duration="1100">
+          <div class="profile-card">
+            <div class="profile-ring"></div>
+            <div class="profile-avatar">
+              <img id="mainProfileImage" src="assets/profile.jpg" alt="Rishi Varma">
+            </div>
+            <div class="profile-info">
+              <span>Available for opportunities</span>
+              <h3 id="cardProfileName">Full Stack Developer</h3>
+              <p>Python • Django • React • SQL</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <a href="#summary" class="scroll-down" aria-label="Scroll down">
+      <i class="bi bi-chevron-down"></i>
+    </a>
+  </header>
+
+  <!-- Summary -->
+  <section id="summary" class="section-padding">
+    <div class="container">
+      <div class="section-heading" data-aos="fade-up">
+        <span>01</span>
+        <h2>Professional Summary</h2>
+        <p>Who I am and what I build.</p>
+      </div>
+
+      <div class="row g-4 align-items-stretch">
+        <div class="col-lg-8" data-aos="fade-up">
+          <div class="content-card h-100">
+            <p id="profileSummary" class="lead mb-0">
+              Enthusiastic and detail-oriented B.Tech Information Technology student
+              with a strong foundation in Python, C, JavaScript, SQL, HTML, CSS,
+              React.js, Node.js, Express.js, Django, Flask, MySQL, and MongoDB.
+              Experienced in developing full-stack web applications through academic
+              and personal projects, with hands-on knowledge of REST APIs,
+              authentication, and database management.
+            </p>
+          </div>
+        </div>
+
+        <div class="col-lg-4" data-aos="fade-left">
+          <div class="stats-card h-100">
+            <div class="stat-item">
+              <strong>300+</strong>
+              <span>LeetCode Problems</span>
+            </div>
+            <div class="stat-item">
+              <strong>2</strong>
+              <span>Internships</span>
+            </div>
+            <div class="stat-item">
+              <strong>2</strong>
+              <span>Full-Stack Projects</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="skills-wrapper mt-4" data-aos="fade-up">
+        <span>Python</span><span>Django</span><span>React.js</span><span>JavaScript</span>
+        <span>HTML5</span><span>CSS3</span><span>Node.js</span><span>Express.js</span>
+        <span>MySQL</span><span>MongoDB</span><span>Git</span><span>Bootstrap</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section id="education" class="section-padding section-gray">
+    <div class="container">
+      <div class="section-heading" data-aos="fade-up">
+        <span>02</span>
+        <h2>Education</h2>
+        <p>My academic journey.</p>
+      </div>
+
+      <div class="timeline" data-aos="fade-up">
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">2022 – 2026</span>
+            <h3>B.Tech — Information Technology</h3>
+            <h5>Gayatri Vidya Parishad College of Engineering (Autonomous)</h5>
+            <p>Visakhapatnam, India</p>
+            <div class="cgpa">CGPA <strong>7.50 / 10</strong></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Internship -->
+  <section id="internship" class="section-padding">
+    <div class="container">
+      <div class="section-heading" data-aos="fade-up">
+        <span>03</span>
+        <h2>Internship Experience</h2>
+        <p>Practical experience and measurable results.</p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-lg-6" data-aos="fade-right">
+          <article class="experience-card">
+            <div class="experience-top">
+              <div class="icon-box"><i class="bi bi-phone"></i></div>
+              <span>Apr 2025 – Jun 2025</span>
+            </div>
+            <h3>Android Developer Intern</h3>
+            <h6>AICTE Virtual Internship · Remote</h6>
+            <ul>
+              <li>Delivered a Resume Builder Android app using Java and XML, adopted by 120+ pilot users.</li>
+              <li>Reduced average resume creation time by 60%.</li>
+              <li>Implemented SharedPreferences and selective Room migration for persistent local storage.</li>
+              <li>Optimized lifecycle and memory patterns across 12 device profiles, decreasing crash rate by 32%.</li>
+              <li>Automated PDF export using Android PDFDocument API.</li>
+            </ul>
+            <div class="tag-row"><span>Java</span><span>XML</span><span>Android</span><span>PDFDocument API</span></div>
+          </article>
+        </div>
+
+        <div class="col-lg-6" data-aos="fade-left">
+          <article class="experience-card">
+            <div class="experience-top">
+              <div class="icon-box"><i class="bi bi-bar-chart-line"></i></div>
+              <span>Apr 2024 – Jun 2024</span>
+            </div>
+            <h3>Data Science Intern</h3>
+            <h6>AICTE Virtual Internship · Remote</h6>
+            <ul>
+              <li>Built a logistic regression model on a 25,000-row dataset.</li>
+              <li>Improved AUC from 0.68 to 0.80 and lowered false positives by 22%.</li>
+              <li>Performed feature engineering and imputation to reduce missing-value impact.</li>
+              <li>Automated preprocessing and evaluation pipelines using Python, pandas and scikit-learn.</li>
+              <li>Used grid search and cross-validation to improve validation precision by 18%.</li>
+            </ul>
+            <div class="tag-row"><span>Python</span><span>Pandas</span><span>Scikit-learn</span><span>ML</span></div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Certificates / Badges -->
+  <section id="certificates" class="py-5 section-gray">
+    <div class="container">
+
+        <div class="section-heading text-center mb-5" data-aos="fade-up">
+            <span class="section-kicker">ACHIEVEMENTS</span>
+            <h2>My <span>Certificate</span></h2>
+            <p>Professional virtual internship achievement.</p>
+        </div>
+
+        <div class="row justify-content-center">
+
+            <div class="col-lg-7 col-md-9" data-aos="zoom-in">
+
+                <div class="certificate-card h-100">
+
+                    <div class="certificate-image-wrap">
+                        <img src="assets/certificate-process-mining.png"
+                             alt="Process Mining Virtual Internship Certificate">
+                        <div class="certificate-overlay">
+                            <i class="bi bi-arrows-fullscreen"></i>
+                            <span>View Certificate</span>
+                        </div>
+                    </div>
+
+                    <div class="certificate-content p-4">
+
+                        <small>
+                            AICTE · EDUSKILLS · CELONIS
+                        </small>
+
+                        <h3>
+                            Process Mining Virtual Internship
+                        </h3>
+
+                        <p>
+                            Successfully completed a 10-week Process Mining
+                            Virtual Internship during January–March 2025,
+                            supported by Celonis.
+                        </p>
+
+                        <button class="btn btn-dark certificate-view-btn"
+                                data-certificate="assets/certificate-process-mining.png">
+                            <i class="bi bi-eye me-1"></i>
+                            View Certificate
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+</section>
+
+  <!-- Projects -->
+  <section id="projects" class="section-padding">
+    <div class="container">
+      <div class="section-heading" data-aos="fade-up">
+        <span>05</span>
+        <h2>Projects</h2>
+        <p>Selected full-stack projects.</p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-lg-6" data-aos="fade-up">
+          <article class="project-card">
+            <div class="project-image">
+              <img src="assets/ambulance-project.webp" alt="Ambulance Tracking System">
+              <div class="project-number">01</div>
+            </div>
+            <div class="project-body">
+              <div class="tag-row mb-3">
+                <span>React</span><span>Node.js</span><span>Express.js</span><span>MongoDB</span>
+              </div>
+              <h3>Ambulance Tracking System</h3>
+              <p>
+                Full-stack emergency response system that enables users to request
+                ambulances, track status and manage emergency information.
+              </p>
+              <ul class="project-points">
+                <li>Secure patient and administrator authentication.</li>
+                <li>Admin dashboard for ambulances, drivers, hospitals and requests.</li>
+                <li>Centralized database for patient and ambulance records.</li>
+              </ul>
+              <div class="project-links">
+                <a href="https://github.com/JSRISHIVARMA" target="_blank" rel="noopener" class="btn btn-dark">
+                  <i class="bi bi-github me-2"></i>GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-lg-6" data-aos="fade-up" data-aos-delay="150">
+          <article class="project-card">
+            <div class="project-image">
+              <img src="assets/counseling-project.svg" alt="Student Counseling Forms">
+              <div class="project-number">02</div>
+            </div>
+            <div class="project-body">
+              <div class="tag-row mb-3">
+                <span>React</span><span>Node.js</span><span>Express.js</span><span>MongoDB</span>
+              </div>
+              <h3>Student Counseling Forms</h3>
+              <p>
+                Full-stack student counseling management system designed to digitize
+                and organize counseling records.
+              </p>
+              <ul class="project-points">
+                <li>Role-based authentication for students and faculty.</li>
+                <li>Digital forms for attendance, academics, counseling and feedback.</li>
+                <li>Admin module to search, update and manage counseling records.</li>
+              </ul>
+              <div class="project-links">
+                <a href="https://github.com/JSRISHIVARMA" target="_blank" rel="noopener" class="btn btn-dark">
+                  <i class="bi bi-github me-2"></i>GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact-section">
+    <div class="container">
+      <div class="contact-box" data-aos="zoom-in">
+        <div>
+          <span class="hero-kicker">LET'S CONNECT</span>
+          <h2>Have an opportunity?</h2>
+          <p>I'm open to entry-level software and full-stack development opportunities.</p>
+        </div>
+        <div class="contact-actions">
+          <a href="mailto:rishivarmaj@gmail.com" class="btn btn-light">
+            <i class="bi bi-envelope me-2"></i>Email Me
+          </a>
+          <a href="tel:+919490351577" class="btn btn-outline-light">
+            <i class="bi bi-telephone me-2"></i>Call
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="row align-items-center g-3">
+        <div class="col-md-6">
+          <p class="mb-0">© <span id="year"></span> Rishi Varma. All rights reserved.</p>
+        </div>
+        <div class="col-md-6 text-md-end">
+          <a href="mailto:rishivarmaj@gmail.com"><i class="bi bi-envelope"></i></a>
+          <a href="https://linkedin.com/in/jsrishivarama" target="_blank" rel="noopener"><i class="bi bi-linkedin"></i></a>
+          <a href="https://github.com/JSRISHIVARMA" target="_blank" rel="noopener"><i class="bi bi-github"></i></a>
+          <a href="#home" class="back-top" aria-label="Back to top"><i class="bi bi-arrow-up"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- AOS JS -->
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="script.js"></script>
+
+
+<div class="certificate-lightbox" id="certificateLightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Close">
+        <i class="bi bi-x-lg"></i>
+    </button>
+    <img id="lightboxImage" src="" alt="Certificate preview">
+</div>
+
+</body>
+</html>

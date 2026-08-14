@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 550">
+  <rect width="1000" height="550" fill="#e7e7e7"/>
+  <rect x="55" y="45" width="890" height="460" rx="20" fill="#fff" stroke="#222" stroke-width="4"/>
+  <circle cx="500" cy="190" r="55" fill="#222"/>
+  <text x="500" y="207" text-anchor="middle" font-family="Arial" font-size="42" fill="#fff">✓</text>
+  <text x="500" y="300" text-anchor="middle" font-family="Arial" font-size="34" font-weight="bold" fill="#222">CERTIFICATE / BADGE</text>
+  <text x="500" y="345" text-anchor="middle" font-family="Arial" font-size="20" fill="#666">Replace this image with your original credential</text>
+</svg>
